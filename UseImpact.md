@@ -4,7 +4,7 @@
 
 |型|使用変数|内容|
 |:-:|:-:|:-:|
-|FLOAT|recoil_speed|反動のスピード|
+|FLOAT|recoil|反動の移動量|
 |FLOAT|x|衝撃波のX座標|
 |FLOAT|y|衝撃波のy座標|
 |FLOAT|x_speed|衝撃波の移動の速度(x軸)|
